@@ -1,0 +1,21 @@
+body { margin: 20px; font-family: "Times New Roman", serif; font-size: 13px; }
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    height: 220px;
+    margin: 0 auto;
+}
+header, footer {
+    background-color: #f0e68c;
+    padding: 10px;
+    height: 35px;
+    box-sizing: border-box;
+}
+main {
+    display: flex;
+    flex: 1;
+}
+article { flex: 1;   background-color: white; padding: 8px; }
+aside   { width: 50px; background-color: pink; padding: 8px; }
+nav     { width: 50px; background-color: #00dcc8; padding: 8px; }

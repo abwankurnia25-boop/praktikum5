@@ -1,0 +1,31 @@
+body {
+    width: 600px;
+    margin: 20px auto;
+}
+div {
+    border: 1px solid #555;
+    box-sizing: border-box;
+}
+.header {
+    height: 60px;
+    background-color: #aedd8e;
+    margin-bottom: 20px;
+}
+.baris {
+    overflow: hidden;
+    margin-bottom: 20px;
+    border: none;
+}
+.kuning {
+    float: left;
+    width: 120px;
+    height: 100px;
+    background-color: #f4ea48;
+}
+.oranye, .biru {
+    float: right;
+    width: 450px;
+    height: 100px;
+}
+.oranye { background-color: #ff6824; }
+.biru   { background-color: #4dd8fa; }

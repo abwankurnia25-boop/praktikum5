@@ -1,0 +1,22 @@
+body {
+    margin: 0;
+}
+.wadah {
+    background-color: #f5f5dc;
+    padding: 10px;
+    overflow: hidden;
+}
+.wadah div {
+    float: left;
+    width: 22%;
+    height: 150px;
+    margin-right: 3%;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.wadah div:last-child { margin-right: 0; }
+.wadah img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}

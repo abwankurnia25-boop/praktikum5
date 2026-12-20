@@ -1,0 +1,14 @@
+body {
+    margin: 20px;
+}
+div {
+    float: left;
+    width: 140px;
+    height: 300px;
+    margin-right: 15px;
+    border: 1px solid #555;
+}
+.kuning { background-color: #f4ea48; }
+.oranye { background-color: #ff6824; }
+.hijau  { background-color: #aedd8e; }
+.biru   { background-color: #4dd8fa; }

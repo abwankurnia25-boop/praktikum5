@@ -1,0 +1,35 @@
+body { margin: 20px; font-family: Arial, sans-serif; font-size: 12px; color: white; }
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 500px;
+    height: 220px;
+    margin: 0 auto;
+    padding: 8px;
+    background-color: #ffaaaa;
+    box-sizing: border-box;
+}
+header, footer {
+    background-color: #99d3cc;
+    text-align: center;
+    padding: 4px;
+    font-weight: bold;
+}
+main { display: flex; gap: 8px; flex: 1; }
+aside   { width: 90px; background-color: #5fb3b3; padding: 6px; text-align: center; font-weight: bold; }
+article { flex: 1; background-color: #ff7b7b; padding: 6px; text-align: center; font-weight: bold; }
+.gambar {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 20px;
+}
+.gambar div {
+    width: 50px;
+    height: 40px;
+    background-color: #ccc;
+    color: #fff;
+    line-height: 40px;
+    font-weight: normal;
+}
